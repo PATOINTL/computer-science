@@ -1,0 +1,165 @@
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f7fa;
+    color: #333;
+    transition: background 0.3s, color 0.3s;
+  }
+  
+  header {
+    background-color: #0078d7;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  nav {
+    margin-top: 10px;
+  }
+  
+  nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  nav a:hover {
+    text-decoration: underline;
+  }
+  
+  .dark-mode-btn {
+    background: white;
+    color: #0078d7;
+    border: none;
+    border-radius: 5px;
+    padding: 6px 10px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  
+  #blog-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 30px;
+  }
+  
+  .blog-post {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s;
+    cursor: pointer;
+  }
+  
+  .blog-post:hover {
+    transform: scale(1.03);
+  }
+  
+  .blog-post img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  .blog-post-content {
+    padding: 15px;
+  }
+  
+  footer {
+    text-align: center;
+    background: #222;
+    color: #ccc;
+    padding: 15px;
+    font-size: 14px;
+  }
+  
+  .create-container {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  label {
+    margin-top: 10px;
+    font-weight: bold;
+  }
+  
+  input, textarea {
+    margin-top: 5px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  textarea {
+    height: 100px;
+  }
+  
+  button {
+    margin-top: 15px;
+    background: #0078d7;
+    color: white;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background: #005fa3;
+  }
+  
+  .dark-mode {
+    background-color: #1e1e1e;
+    color: #eee;
+  }
+  
+  .dark-mode header {
+    background-color: #333;
+  }
+  
+  .dark-mode .blog-post {
+    background: #2a2a2a;
+    color: #eee;
+  }
+  
+  .admin-actions {
+    margin-top: 10px;
+  }
+  
+  .admin-actions button {
+    background: #ff5252;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 6px 10px;
+    margin-right: 5px;
+    cursor: pointer;
+  }
+  
+  .admin-actions button:first-child {
+    background: #4CAF50;
+  }
+  
+  .admin-actions button:hover {
+    opacity: 0.8;
+  }
+  
+
+
+
+  

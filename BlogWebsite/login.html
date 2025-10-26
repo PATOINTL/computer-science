@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login | My Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Admin Login</h1>
+  </header>
+
+  <main class="create-container">
+    <form id="loginForm">
+      <label>Username:</label>
+      <input type="text" id="username" required>
+
+      <label>Password:</label>
+      <input type="password" id="password" required>
+
+      <button type="submit">Login</button>
+    </form>
+  </main>
+
+  <footer><p>&copy; 2025 My Computer Science Blog</p></footer>
+
+  <script>
+    const loginForm = document.getElementById('loginForm');
+    const adminUser = "admin";
+    const adminPass = "12345"; // change this to your preferred password
+
+    loginForm.addEventListener('submit', function(e){
+      e.preventDefault();
+
+      const user = document.getElementById('username').value;
+      const pass = document.getElementById('password').value;
+
+      if(user === adminUser && pass === adminPass){
+        localStorage.setItem('isLoggedIn', 'true');
+        alert('Login successful!');
+        window.location.href = 'create.html';
+      } else {
+        alert('Invalid username or password.');
+      }
+    });
+  </script>
+</body>
+</html>
